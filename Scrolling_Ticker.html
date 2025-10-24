@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scrolling_Ticker</title>
+  <style>
+    body {
+      margin: 0;
+	  width:100%;
+	  height:174vh;
+	  display:flex ;
+	  align-items:center ;
+	  background:#30407296;
+	  overflow:hidden ;
+      font-family: sans-serif;
+    }
+
+    .our-scrolling-ticker {
+      background-color: #f5f5f5; /* رنگ پس‌زمینه */
+      padding: 15px 0;
+    }
+
+    .scrolling-ticker-box {
+      position: relative;
+      display: flex;
+      overflow: hidden;
+      user-select: none;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .scrolling-content {
+      flex-shrink: 0;
+      display: flex;
+      gap: 20px;
+      min-width: 100%;
+      animation: scroll 21s linear infinite;
+    }
+
+    .scrolling-content div {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.2em;
+      color: #000000;
+    }
+
+    @keyframes scroll {
+      from {
+        transform: translateX(0);
+      }
+      to {
+        transform: translateX(50%);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="our-scrolling-ticker">
+    <div class="scrolling-ticker-box">
+      <div class="scrolling-content">
+        <div><span>siteup_web</span> ⭐</div>
+        <div><span>جای تبلیغ شما</span> ⭐</div>
+        <div><span>شماره تماس </span> ⭐</div>
+        <div><span>ادرس دفتر</span> ⭐</div>
+        <div><span>اسم شرکت شما</span> ⭐</div>
+        <div><span>خدمات شما  </span> ⭐</div>
+        <div><span> ادرس سایت شما</span> ⭐</div>
+        <div><span>تبلیغات</span> ⭐</div>
+        <div><span>اموزش ها  </span> ⭐</div>
+        <div><span>تخصص شما </span> ⭐</div>
+        <div><span>   امکانات شما</span> ⭐</div>
+        <div><span>پشتبانی</span> ⭐</div>
+
+        <!-- دوباره تکرار برای لوپ بی‌پایان -->
+        <div><span>siteup_web</span> ⭐</div>
+        <div><span>جای تبلیغ شما</span> ⭐</div>
+        <div><span>شماره تماس </span> ⭐</div>
+        <div><span>ادرس دفتر</span> ⭐</div>
+        <div><span>اسم شرکت شما</span> ⭐</div>
+        <div><span>خدمات شما  </span> ⭐</div>
+        <div><span> ادرس سایت شما</span> ⭐</div>
+        <div><span>تبلیغات</span> ⭐</div>
+        <div><span>اموزش ها  </span> ⭐</div>
+        <div><span>تخصص شما </span> ⭐</div>
+        <div><span>   امکانات شما</span> ⭐</div>
+        <div><span>پشتبانی</span> ⭐</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
